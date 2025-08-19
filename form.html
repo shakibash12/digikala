@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/* 
+            pseudoc class => hover active visited link focus 
+            pseudo elements => :: elemenets:: elements:
+
+            elements:pseudo-class::pseudo-elements
+        */
+        form{
+            width: 35%;
+            padding: 30px;
+            box-sizing: border-box;
+            background-color: #2b2b2b;
+            margin: 50px auto;
+            label{
+                display: inline-block;
+                font-size: 20px;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: whitesmoke;
+                margin-bottom: 10px;
+                text-transform: capitalize;
+            }
+            input[type=text],input[type=email],textarea{
+                display: block;
+                width: 50%;
+                height: 30px;
+                margin-bottom: 15px;
+                outline: none;
+                border: none;
+                transition: 300ms;
+            }
+            input[type=text]:focus::placeholder,input[type=email]:focus::placeholder,textarea:focus::placeholder{
+                color: aqua;
+            }
+            input[type=text]::placeholder,input[type=email]::placeholder,textarea::placeholder{
+                font-size: 16px;
+                color: blueviolet;
+                text-transform: capitalize;
+                font-weight: bold;
+                text-align: center;
+                transition: 300ms;
+            }
+            textarea{
+                resize:none;
+                height: 150px;
+            }
+            input[type=text]:focus,input[type=email]:focus,textarea:focus{
+                width: 100%;
+            }
+            input[type=submit]{
+                width: 100px;
+                height: 30px;
+                background-color: green;
+                color: whitesmoke;
+                text-transform: capitalize;
+            }
+        }
+      
+    </style>
+</head>
+<body>
+    
+
+         <form action="" method="">
+            <label for="fullname">fullname</label>
+            <input type="text" name="fullname" id="fullname" placeholder="fullname....!">
+            <label for="email">email</label>
+            <input type="email" name="email" id="email" placeholder="email.....!">
+            <label for="comment">comment</label>
+            <textarea name="comment" id="comment" placeholder="comment...!" ></textarea>
+            <input type="submit" value="register">
+         </form>  
+        
+
+</body>
+</html>

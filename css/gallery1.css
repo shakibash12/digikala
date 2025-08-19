@@ -1,0 +1,106 @@
+.footer{
+    width: 100%;
+    height: 500px;
+    margin-top: 100px;
+    .footer-top{
+        width: 87%;
+        height: 200px;
+        margin: 0 auto;
+        display: flex;
+        .footer-top-text{
+            width: 65%;
+            height: 100%;
+            h1{
+                font-family: yekan;
+                font-size: 20px;
+                font-weight: normal;
+            }
+            p{
+                font-family: yekan;
+                font-size: 14px;
+                font-weight: normal;
+                color: #E3E4E6;
+                margin-top: 13px;
+                line-height: 1.8;
+                background: linear-gradient(to bottom, gray 70%, rgba(0,0,0,0));
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+            a{
+                color: #19CBE5;
+                font-family: yekan;
+                font-size: 14px;
+                font-weight: normal;
+                display: block;
+                margin-top: 10px;
+                text-decoration: none;
+            }
+        }
+        .footer-top-images{
+            margin-right: 50px;
+            img{
+                width: 75px;
+                height: 75px;
+                margin-top: 38px;
+                margin-right: 15px;
+                border: 1px solid #E0E0E2;
+                padding: 15px;
+                border-radius: 10px;
+            }
+        }
+    }
+    h1{
+        width: 87%;
+        margin: 0 auto;
+    }
+    .footer-center{
+        width: 87%;
+        height: 15%;
+        margin: 5px auto;
+        display: flex;
+        justify-content: center;
+        p{
+            font-family: yekan;
+            font-size: 12px;
+            font-weight: normal;
+            color: #81858B;
+            margin-top: 36px;
+        }
+    }
+    .footer-buttom{
+        width: 100%;
+        height: 200px;
+        background-color: #F0F0F1;
+        margin: 0 auto;
+            .footer-buttom-row1{
+                width: 87%;
+                height: 100px;
+                margin: 0 auto;
+                display: flex;
+                .footer-buttom-row1-images{
+                    width: 209.5px;
+                    height: 100px;
+                    img{
+                        width: 107.05px;
+                        height: 20px;
+                        margin: 30px 25%;
+                    }
+                }
+            }
+            .footer-buttom-row2{
+                width: 87%;
+                height: 50px;
+                margin: 0 auto;
+                display: flex;
+                .footer-buttom-row2-images{
+                    width: 279.33px;
+                    height: 100px;
+                    img{
+                        width: 121.25px;
+                        height: 20px;
+                        margin: 30px 25%;
+                    }
+                }
+            }
+    }
+}

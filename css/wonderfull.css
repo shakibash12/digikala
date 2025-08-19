@@ -1,0 +1,151 @@
+.wonderfull{
+    width: 100%;
+    height: 300px;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    box-sizing: border-box;
+    .wonderfull-center{
+        width: 80%;
+        height: 100%;
+        background-color: #D12D4C;
+        padding: 20px 0px 20px 0 ;
+        border-radius: 16px;
+        .swiper {
+            width: 100%;
+            height: 100%;
+          }
+      
+          .swiper-slide {
+            text-align: center;
+            font-size: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            .swiper-slide-item{
+              width: 100%;
+              height: 100%;
+              background-color: #D12D4C;
+              padding-top: 20px;
+              box-sizing: border-box;
+              .swiper-slide-item-image-1{
+                width: 88px;
+                height: 88px;
+                display: block;
+                margin: 0 auto;
+              }
+              .clock{
+                width: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                column-gap: 5px;
+                margin-top: 20px;
+                flex-direction: row-reverse;
+                .hours,.minutes,.seconds{
+                  font-family: var(--font-number);
+                  padding: 5px;
+                  background-color: whitesmoke;
+                  font-size: 14px;
+                  border-radius: 5px;
+                }
+                span{
+                  color: whitesmoke;
+
+                }
+              }
+              .swiper-slide-item-image-2{
+                width: 80px;
+                height: 80px;
+                display: block;
+                margin: 10px auto;
+              }
+              a{
+                display: block;
+                width: 100%;
+                font-family: var(--font-family);
+                font-size: 14px;
+                color: whitesmoke;
+                text-decoration: none;
+                margin-top: -10px;
+              }
+            }
+            .swiper-slide-product{
+              width: 100%;
+              height: 100%;
+              padding-top: 20px;
+              box-sizing: border-box;
+              background-color: white;
+              img{
+                width: 132px;
+                height: 132px;
+                display: block;
+                margin: 0 auto;
+              }
+              p{
+                font-family: yekan;
+                font-size: 12px;
+                color: grey;
+                line-height: 25px;
+                display: -webkit-box;
+                -webkit-box-orient: vertical;
+                box-orient: vertical;
+                -webkit-line-clamp: 2;
+                line-clamp: 2;
+                overflow: hidden;
+                width: 80%;
+                margin: 0 auto;
+                text-align: right;
+              }
+              .price{
+                margin-top: 10px;
+                width: 100%;
+                display: flex;
+                flex-direction: row-reverse;
+                justify-content: space-between;
+                .price-real{
+                  padding-left: 10px;
+                  font-family: yekannumber;
+                  font-size: 18px;
+                  display: flex;
+                  align-items: center;
+                  flex-direction: row-reverse;
+                  img{
+                    width: 16px;
+                    height: 16px;
+                  }
+                }
+                .price-discount{
+                  font-family: yekannumber;
+                  font-size: 14px;
+                  color: whitesmoke;
+                  background-color: #D12D4C;
+                  margin-right: 10px;
+                  border-radius: 20px;
+                  padding: 0 5px;
+                  display: flex;
+                  align-items: center;
+                }
+              }
+              .real{
+                font-family: var(--font-number);
+                font-size: 14px;
+                width: 80%;
+                text-align: left;
+                margin-right: 15px;
+                color: grey;
+                text-decoration: line-through;
+              }
+            }
+          }
+      
+          .swiper-slide img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+    }
+}

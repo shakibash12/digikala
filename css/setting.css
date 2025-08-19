@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: Yekan;
+    src: url(../fonts/fa/IRANYekanWeb.woff);
+}
+@font-face {
+    font-family: YekanNumber;
+    src: url(../fonts/fa/Yekan.ttf);
+    
+}
+@font-face {
+    font-family: yekannumber;
+    src: url();
+}
+:root{
+    --font-family:Yekan;
+    --font-number:yekannumber;
+}
+.wrapper{
+    width: 100%;
+}
+.border-left{
+    border-left: 1px solid lightgrey;
+}
+.border-top{
+    border-top: 1px solid lightgrey;
+}
